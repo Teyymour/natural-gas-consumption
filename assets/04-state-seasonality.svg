@@ -119,7 +119,7 @@
 <text x='79.63' y='52.89' style='font-size: 12.00px;fill: #18303D; font-family: "Arial";' textLength='357.47px' lengthAdjust='spacingAndGlyphs'>Power-sector gas use: summer daily average / winter daily average</text>
 <text x='79.63' y='33.60' style='font-size: 19.00px; font-weight: bold;fill: #18303D; font-family: "Arial";' textLength='352.74px' lengthAdjust='spacingAndGlyphs'>Summer power demand varies by state</text>
 <text x='79.63' y='467.62' style='font-size: 9.00px;fill: #18303D; font-family: "Arial";' textLength='183.05px' lengthAdjust='spacingAndGlyphs'>Above 1: summer peak. Below 1: winter peak.</text>
-<text x='79.63' y='477.34' style='font-size: 9.00px;fill: #18303D; font-family: "Arial";' textLength='270.56px' lengthAdjust='spacingAndGlyphs'>Vermont is gray: EIA marks four seasonal months as not applicable.</text>
+<text x='79.63' y='477.34' style='font-size: 9.00px;fill: #18303D; font-family: "Arial";' textLength='93.54px' lengthAdjust='spacingAndGlyphs'>Vermont is unavailable.</text>
 <text x='79.63' y='487.06' style='font-size: 9.00px;fill: #18303D; font-family: "Arial";' textLength='214.54px' lengthAdjust='spacingAndGlyphs'>Source: U.S. Energy Information Administration (EIA).</text>
 </g>
 </svg>
