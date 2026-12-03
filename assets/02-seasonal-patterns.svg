@@ -311,7 +311,7 @@
 <circle cx='418.37' cy='459.01' r='3.41' style='stroke-width: 0.84; stroke: none; fill: #B76519;' />
 <text x='342.56' y='462.74' style='font-size: 10.40px;fill: #18303D; font-family: "Arial";' textLength='60.70px' lengthAdjust='spacingAndGlyphs'>2001 to 2005</text>
 <text x='433.49' y='462.74' style='font-size: 10.40px;fill: #18303D; font-family: "Arial";' textLength='60.70px' lengthAdjust='spacingAndGlyphs'>2021 to 2025</text>
-<text x='45.90' y='52.89' style='font-size: 12.00px;fill: #18303D; font-family: "Arial";' textLength='428.19px' lengthAdjust='spacingAndGlyphs'>Each pair of dots compares the same month. All four panels use the same scale.</text>
+<text x='45.90' y='52.89' style='font-size: 12.00px;fill: #18303D; font-family: "Arial";'>Each pair of dots compares the same month.</text>
 <text x='45.90' y='33.60' style='font-size: 19.00px; font-weight: bold;fill: #18303D; font-family: "Arial";' textLength='466.68px' lengthAdjust='spacingAndGlyphs'>Monthly gas consumption: early and recent periods</text>
 <text x='45.90' y='487.06' style='font-size: 9.00px;fill: #18303D; font-family: "Arial";' textLength='214.54px' lengthAdjust='spacingAndGlyphs'>Source: U.S. Energy Information Administration (EIA).</text>
 </g>
